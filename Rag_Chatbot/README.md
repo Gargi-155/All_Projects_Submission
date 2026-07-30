@@ -1,14 +1,14 @@
 # Amazon Quarterly Report RAG Chatbot
 
-**Author:** Akshat Garg  
+**Name:** Gargi 
 
-**Registration Number:** 23BCE10641 
+**Registration Number:** 23BCE11333
 
-**Application Number:** IN26011052
+**Application Number:** IN26011023
 
-**Batch Number:** 1A
+**Batch Number:** 2B
 
-**Email ID:** akshat.23bce10641@vitbhopal.ac.in  
+**Email ID:** gargi.23bce11333@vitbhopal.ac.in 
 
 A retrieval-augmented generation (RAG) chatbot that answers questions about
 Amazon's quarterly report (10-Q), grounded in the actual filing text — with
